@@ -1,4 +1,4 @@
-# Ābolu ķērājs: zelta ābols
+# Gold digger: zelta monēta
 
 Mērķis: atrast dārgumu lādi, pirms beidzas gājieni.
 
